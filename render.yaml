@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: india-all-in-one-stremio
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: TMDB_API_KEY
+        sync: false
+      - key: HOLLYWOOD_LANG
+        value: en-US
+      - key: CUSTOM_M3U_URL
+        sync: false

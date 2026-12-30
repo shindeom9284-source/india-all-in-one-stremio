@@ -1,0 +1,16 @@
+{
+  "name": "india-all-in-one-stremio-addon",
+  "version": "5.0.0",
+  "description": "Unified Stremio addon: Live Marathi, Sports & Hindi TV + 7 custom channel/M3U slots + All major Indian OTT Movie & Series catalogs (JioHotstar, Netflix, Prime Video, ZEE5, SonyLIV, Amazon MX Player, Apple TV+, aha, Sun NXT, hoichoi, Lionsgate Play, Planet Marathi) + Hollywood + streams.json (raw magnet, infoHash & HTTP URLs)",
+  "main": "addon.js",
+  "scripts": {
+    "start": "node addon.js",
+    "check": "node --check addon.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "stremio-addon-sdk": "^1.6.10"
+  }
+}

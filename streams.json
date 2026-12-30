@@ -1,0 +1,33 @@
+{
+  "_instructions": "Keyed by IMDb ID (movies: tt1234567, series episodes: tt1234567:season:episode). Keys starting with _ are ignored. Each array item can be: (1) an object with 'magnet' (raw magnet:?xt=urn:btih:... link, hex or Base32), (2) an object with 'infoHash' (+ optional 'fileIdx' & 'sources'), (3) an object with direct HTTP/HTTPS 'url' (.mp4/.m3u8), or (4) a bare magnet:/http(s): string. Set 'enabled': false to hide an item without deleting it.",
+  "_example_infoHash_entry": [
+    {
+      "name": "My Torrent",
+      "title": "Movie Title (1080p P2P)",
+      "infoHash": "REPLACE_WITH_40_CHAR_HEX_OR_32_CHAR_BASE32_HASH",
+      "fileIdx": 0,
+      "sources": [
+        "tracker:udp://tracker.opentrackr.org:1337/announce"
+      ]
+    }
+  ],
+  "_example_series_tt1234567:1:1": [
+    {
+      "name": "My Torrent",
+      "title": "Series S01E01",
+      "magnet": "magnet:?xt=urn:btih:REPLACE_WITH_HASH&dn=Series+S01E01&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"
+    }
+  ],
+  "tt1254207": [
+    {
+      "name": "My Torrent",
+      "title": "Big Buck Bunny (Open Source Magnet Test)",
+      "magnet": "magnet:?xt=urn:btih:9f86563ce2ed86bbfedd5d3e9f4e55aedd660960&dn=Big+Buck+Bunny&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce"
+    },
+    {
+      "name": "MyProvider",
+      "title": "Sample 1080p MP4 (Big Buck Bunny - Open Source Test)",
+      "url": "http://distribution.bbb3d.renderfarming.net/video/mp4/bbb_sunflower_1080p_30fps_normal.mp4"
+    }
+  ]
+}

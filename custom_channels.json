@@ -1,0 +1,75 @@
+{
+  "_instructions": "Paste legally authorized direct .m3u8 or .mp4 live stream URLs below and change enabled from false to true. Disabled entries (enabled: false) stay hidden in Stremio so you do not see broken tiles. Valid category values: 'sports', 'marathi', 'hindi'. Optional HTTP headers (User-Agent, Referer, Origin) are forwarded automatically via behaviorHints.",
+  "channels": [
+    {
+      "enabled": false,
+      "id": "star_sports_1_hd",
+      "category": "sports",
+      "name": "Star Sports 1 HD",
+      "description": "Custom authorized live stream for Star Sports 1 HD",
+      "logo": "https://placehold.co/400x240/0b3d91/ffffff?text=Star+Sports+1+HD",
+      "url": "PASTE_YOUR_AUTHORIZED_M3U8_URL_HERE",
+      "headers": {}
+    },
+    {
+      "enabled": false,
+      "id": "star_sports_1_hindi_hd",
+      "category": "sports",
+      "name": "Star Sports 1 Hindi HD",
+      "description": "Custom authorized live stream for Star Sports 1 Hindi HD",
+      "logo": "https://placehold.co/400x240/0b3d91/ffffff?text=Star+Sports+1+Hindi+HD",
+      "url": "PASTE_YOUR_AUTHORIZED_M3U8_URL_HERE",
+      "headers": {}
+    },
+    {
+      "enabled": false,
+      "id": "star_sports_2_hindi_hd",
+      "category": "sports",
+      "name": "Star Sports 2 Hindi HD",
+      "description": "Custom authorized live stream for Star Sports 2 Hindi HD",
+      "logo": "https://placehold.co/400x240/0b3d91/ffffff?text=Star+Sports+2+Hindi+HD",
+      "url": "PASTE_YOUR_AUTHORIZED_M3U8_URL_HERE",
+      "headers": {}
+    },
+    {
+      "enabled": false,
+      "id": "star_pravah_hd",
+      "category": "marathi",
+      "name": "Star Pravah HD",
+      "description": "Custom authorized live stream for Star Pravah HD",
+      "logo": "https://placehold.co/400x240/7a1c1c/ffffff?text=Star+Pravah+HD",
+      "url": "PASTE_YOUR_AUTHORIZED_M3U8_URL_HERE",
+      "headers": {}
+    },
+    {
+      "enabled": false,
+      "id": "colors_marathi_hd",
+      "category": "marathi",
+      "name": "Colors Marathi HD",
+      "description": "Custom authorized live stream for Colors Marathi HD",
+      "logo": "https://placehold.co/400x240/6a1b9a/ffffff?text=Colors+Marathi+HD",
+      "url": "PASTE_YOUR_AUTHORIZED_M3U8_URL_HERE",
+      "headers": {}
+    },
+    {
+      "enabled": false,
+      "id": "zee_marathi_hd",
+      "category": "marathi",
+      "name": "Zee Marathi HD",
+      "description": "Custom authorized live stream for Zee Marathi HD",
+      "logo": "https://placehold.co/400x240/1b5e20/ffffff?text=Zee+Marathi+HD",
+      "url": "PASTE_YOUR_AUTHORIZED_M3U8_URL_HERE",
+      "headers": {}
+    },
+    {
+      "enabled": false,
+      "id": "abp_majha",
+      "category": "marathi",
+      "name": "ABP Majha",
+      "description": "Custom authorized live stream for ABP Majha (backup if not currently active in iptv-org)",
+      "logo": "https://placehold.co/400x240/b71c1c/ffffff?text=ABP+Majha",
+      "url": "PASTE_YOUR_AUTHORIZED_M3U8_URL_HERE",
+      "headers": {}
+    }
+  ]
+}
